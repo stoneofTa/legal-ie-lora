@@ -1,0 +1,12 @@
+cat > .gitignore << 'EOF'
+data/
+outputs/
+checkpoints/
+*.log
+*.pt
+*.pth
+*.bin
+*.safetensors
+__pycache__/
+.venv/
+EOF

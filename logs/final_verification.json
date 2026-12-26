@@ -1,0 +1,38 @@
+{
+  "adapter_weights": {
+    "tensors": 392,
+    "elements": 161480704,
+    "nan": 0,
+    "inf": 0,
+    "zeros": 0,
+    "max_abs": 0.020805345848202705
+  },
+  "adapter_r": 64,
+  "adapter_alpha": 128,
+  "target_modules": [
+    "v_proj",
+    "k_proj",
+    "up_proj",
+    "gate_proj",
+    "q_proj",
+    "o_proj",
+    "down_proj"
+  ],
+  "optimizer_steps": 96,
+  "loss_grad_entries": 96,
+  "all_loss_grad_finite": true,
+  "last_loss": 0.5186423063278198,
+  "last_grad_norm": 0.9304229021072388,
+  "sha256": {
+    "scripts/score.py": "fefe04a5ff09b3ed3b95978af52a2fc6df84c5d5d164b3d107d4e49640e8bae0",
+    "data/train.jsonl": "8d9265ccda940cc93a294646276ba7c62b0d99c8118a619cfd727b2c79ac3742",
+    "data/test.jsonl": "7275f9b65d096947d5fe79fbffecc9f2c6bac6ac59e2d51c26d5b39aaf6ffd5b",
+    "output/lora_predictions.jsonl": "b31cfa82871f21523e09bba5516bc3f22b9b664b7d13b224b84eb37969eff5c9",
+    "output/baseline_predictions.jsonl": "fbf0a5f0794ad9520ed32f906f541a0cfac8902b4d43bb9e8bb072637051f42f"
+  },
+  "sha256_legacy_unchanged": {
+    "scripts/score.py": "fefe04a5ff09b3ed3b95978af52a2fc6df84c5d5d164b3d107d4e49640e8bae0",
+    "data/train.jsonl": "8d9265ccda940cc93a294646276ba7c62b0d99c8118a619cfd727b2c79ac3742",
+    "data/test.jsonl": "7275f9b65d096947d5fe79fbffecc9f2c6bac6ac59e2d51c26d5b39aaf6ffd5b"
+  }
+}

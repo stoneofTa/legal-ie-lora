@@ -1,0 +1,22 @@
+{
+  "num_optimizer_steps": 96,
+  "first_step": {
+    "loss": 3.2884867191314697,
+    "grad_norm": 7.293229103088379,
+    "learning_rate": 0.0,
+    "epoch": 0.03187250996015936,
+    "step": 1
+  },
+  "last_step": {
+    "loss": 0.5186423063278198,
+    "grad_norm": 0.9304229021072388,
+    "learning_rate": 2.792181348726941e-08,
+    "epoch": 3.0,
+    "step": 96
+  },
+  "all_losses_finite": true,
+  "all_grad_norms_finite": true,
+  "nonfinite_lora_tensors": 0,
+  "peak_cuda_memory_gib": 17.844,
+  "train_runtime_seconds": 186.2537
+}
