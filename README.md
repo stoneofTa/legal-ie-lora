@@ -1,4 +1,3 @@
-```markdown
 # legal-ie-lora
 
 基于 Qwen2.5-7B-Instruct 的 LoRA 微调项目，用于中文法律咨询文本的结构化信息抽取。
